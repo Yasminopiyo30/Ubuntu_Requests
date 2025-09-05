@@ -1,11 +1,12 @@
 # Ubuntu_Requests: Ubuntu-Inspired Image Fetcher
 
 > **"I am because we are."**  
-> — The Wisdom of Ubuntu
+> — The Wisdom of Ubuntu  
+> _"A person is a person through other persons."_
 
-This simple yet meaningful Python program embodies the spirit of **Ubuntu**: community, respect, sharing, and connection. It allows you to fetch images from the global web — a shared digital community — and save them locally with care and intention.
+This Python program embodies the **Ubuntu philosophy**: community, respect, sharing, and mindful connection. It allows you to fetch images from the web — a global, shared space — and save them locally with care and intention.
 
-By downloading images from public URLs, this tool celebrates the beauty of open sharing while practicing respectful, error-aware programming.
+By downloading images from public URLs, this tool celebrates the beauty of open sharing while practicing **respectful, error-aware programming**.
 
 ---
 
@@ -26,9 +27,9 @@ It’s a small act of digital connection — fetching something shared by someon
 
 ## 🛠️ How to Run It
 
-### 1. Clone or Download the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone
+git clone https://github.com/Yasminopiyo30/Ubuntu_Requests.git
 cd Ubuntu_Requests
 ```
